@@ -28,7 +28,7 @@ class FIndex(object):
 
     def next(self):
         """Python 2 interface to Python 3 iterator."""
-        return self.__next__()
+        pass
 
     def __next__(self):
         """Iterate to next contiguous index tuple."""

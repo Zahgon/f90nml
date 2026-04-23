@@ -26,8 +26,7 @@ def read(nml_path):
     >>> parser = f90nml.Parser()
     >>> nml = parser.read(nml_file)
     """
-    parser = Parser()
-    return parser.read(nml_path)
+    pass
 
 
 def reads(nml_string):
@@ -42,8 +41,7 @@ def reads(nml_string):
     >>> parser = f90nml.Parser()
     >>> nml = parser.reads(nml_str)
     """
-    parser = Parser()
-    return parser.reads(nml_string)
+    pass
 
 
 def write(nml, nml_path, force=False, sort=False):
@@ -72,13 +70,7 @@ def write(nml, nml_path, force=False, sort=False):
 
     >>> nml.write('data.nml', sort=True)
     """
-    # Promote dicts to Namelists
-    if not isinstance(nml, Namelist) and isinstance(nml, dict):
-        nml_in = Namelist(nml)
-    else:
-        nml_in = nml
-
-    nml_in.write(nml_path, force=force, sort=sort)
+    pass
 
 
 def patch(nml_path, nml_patch, out_path=None):
@@ -96,6 +88,4 @@ def patch(nml_path, nml_patch, out_path=None):
     original namelist file.  Any modified values will be formatted based on the
     settings of the ``Namelist`` object.
     """
-    parser = Parser()
-
-    return parser.read(nml_path, nml_patch, out_path)
+    pass
